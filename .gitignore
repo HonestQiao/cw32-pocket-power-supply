@@ -1,0 +1,5 @@
+output/
+RTE/
+*.uvoptx
+EventRecorderStub.scvd
+*.uvguix.*
