@@ -401,7 +401,7 @@ void screen_power_state_0x11(void)
 
             sprintf(buf, "%dV", FS2711_PDO_List.pdo_max_volt[pdo_id] / 1000); //
             LCD_ShowString(47, 0, buf, LCD_RGB888_to_RGB565(0x3ce025), BLACK, FONT_1, 0);
-            sprintf(buf, "%d.%.2dA", FS2711_PDO_List.pdo_max_curr[pdo_id] / 1000, FS2711_PDO_List.pdo_max_curr[pdo_id] / 100 % 10); //
+            sprintf(buf, "%d.%.2dA", FS2711_PDO_List.pdo_max_curr[pdo_id] / 1000, FS2711_PDO_List.pdo_max_curr[pdo_id] / 10 % 100); //
             LCD_ShowString(76, 0, buf, LCD_RGB888_to_RGB565(0x3ce025), BLACK, FONT_1, 0);
             sprintf(buf, "%.2d.%.2dV", FS2711_PDO_List.pdo_max_volt[pdo_id] / 1000, FS2711_PDO_List.pdo_max_volt[pdo_id] / 10 % 100); // 5000mv
             LCD_ShowString(191, 60, buf, WHITE, BLACK, FONT_1, 0);
